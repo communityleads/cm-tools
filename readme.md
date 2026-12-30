@@ -32,6 +32,7 @@
 | Website&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Description |
 | -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
 | [Canva](https://www.canva.com/) | Canva is a graphic design platform that is used to create social media graphics and presentations.|
+| [LobbyClip photo layout](https://www.lobbyclip.com/#studio) | Free browser-local two-photo PNG board with a fixed branded layout; separate AI video generation is paid. |
 
 ## Documentation
 
